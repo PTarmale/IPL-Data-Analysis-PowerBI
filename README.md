@@ -75,7 +75,7 @@ Provides a summary of IPL tournament statistics.
 - Total wickets by bowler
 - Economy rate by team
 
-![IPL Overall Dashboard](Dashboard_Screenshots/overall_dashboard.webp)
+[📥 Download IPL Power BI Dashboard](./IPL_Dashboard.pbix)
 
 ### Page 2: Player Performance Analysis
 
@@ -94,7 +94,7 @@ Focuses on individual batting and player statistics.
 - Total runs by team
 - Player-wise batting statistics and run-outs
 
-![Player Performance Analysis](Dashboard_Screenshots/player_performance.webp)
+[📥 Download IPL Power BI Dashboard](./IPL_Dashboard.pbix)
 
 ### Page 3: Team Performance Analysis
 
@@ -108,7 +108,7 @@ Compares team performance and toss-related statistics.
 - Team-wise toss winner counts
 - Venue filter
 
-![Team Performance Analysis](Dashboard_Screenshots/team_analysis.webp)
+[📥 Download IPL Power BI Dashboard](./IPL_Dashboard.pbix)
 
 ### Page 4: City & Venue Analysis
 
@@ -123,7 +123,7 @@ Explores the distribution of IPL matches across cities and stadiums.
 - Toss wins by team and city
 - Venue and winner comparison
 
-![City and Venue Analysis](Dashboard_Screenshots/venue_analysis.webp)
+[📥 Download IPL Power BI Dashboard](./IPL_Dashboard.pbix)
 
 ## ⚙️ Data Cleaning and Transformation
 
