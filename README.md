@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This project analyzes Indian Premier League (IPL) cricket data using Microsoft Power BI. It focuses on player performance, team performance, toss decisions, match results, city-wise matches and stadium statistics.
+This project analyzes Indian Premier League (IPL) cricket data using Microsoft Power BI. It focuses on player performance, team performance, toss decisions, match results, city-wise matches, venue statistics, and seasonal trends.
 
 The project uses match-level and ball-by-ball datasets to transform raw cricket data into interactive dashboards and meaningful visual insights.
 
@@ -21,7 +21,8 @@ The project uses match-level and ball-by-ball datasets to transform raw cricket 
 - Power Query
 - DAX (Data Analysis Expressions)
 - Microsoft Excel
-- CSV datasets
+- CSV Datasets
+- GitHub
 
 ## 📂 Dataset Description
 
@@ -32,8 +33,7 @@ The project uses two datasets:
 Contains match-level information such as:
 
 - Match ID
-- Season
-- City and date
+- Season, city, and date
 - Team 1 and Team 2
 - Toss winner and toss decision
 - Match winner
@@ -56,51 +56,52 @@ Contains ball-by-ball information such as:
 
 ## 📊 Dashboard Pages
 
-The Power BI report contains four dashboard pages.
+The Power BI report contains four interactive dashboard pages.
 
-### Page 1: IPL Overall Dashboard
+### 1. IPL Overall Dashboard
 
-Provides a summary of IPL tournament statistics.
+Provides an overall summary of IPL tournament statistics.
 
 **Analysis included:**
-- Total seasons
-- Total runs
-- Total matches
-- Total wickets
-- Total teams
-- Matches won by team
-- Runs scored over the years
+
+- Total seasons, runs, matches, wickets, and teams
+- Matches won by each team
+- Runs scored across seasons
 - Win percentage by toss decision
 - Top run scorers
-- Total wickets by bowler
+- Wickets by bowler
 - Economy rate by team
 
-Screenshot 2026-12-05 194531.png
+**Dashboard Screenshot:**
 
-### Page 2: Player Performance Analysis
+![IPL Overall Dashboard](./Dashboard_Screenshots/overall_dashboard.png)
+
+### 2. Player Performance Analysis
 
 Focuses on individual batting and player statistics.
 
 **Analysis included:**
-- Player name and team filters
-- Total runs
-- Total fours (4s)
-- Total sixes (6s)
+
+- Player and team filters
+- Total runs, fours, and sixes
 - Average strike rate
 - Player-wise batting runs
 - Half-centuries (50s)
 - Centuries (100s)
-- Total fours and sixes by batsman
-- Total runs by team
-- Player-wise batting statistics and run-outs
+- Fours and sixes by batsman
+- Runs by team
+- Player batting statistics and run-outs
 
-[📥 Download IPL Power BI Dashboard](./IPL_Dashboard.pbix)
+**Dashboard Screenshot:**
 
-### Page 3: Team Performance Analysis
+![Player Performance Analysis](./Dashboard_Screenshots/player_performance.png)
+
+### 3. Team Performance Analysis
 
 Compares team performance and toss-related statistics.
 
 **Analysis included:**
+
 - Toss winner statistics
 - Total runs by winning team
 - Wins by runs and wickets
@@ -108,14 +109,17 @@ Compares team performance and toss-related statistics.
 - Team-wise toss winner counts
 - Venue filter
 
-[📥 Download IPL Power BI Dashboard](./IPL_Dashboard.pbix)
+**Dashboard Screenshot:**
 
-### Page 4: City & Venue Analysis
+![Team Performance Analysis](./Dashboard_Screenshots/team_analysis.png)
+
+### 4. City & Venue Analysis
 
 Explores the distribution of IPL matches across cities and stadiums.
 
 **Analysis included:**
-- City and stadium filter
+
+- City and stadium filters
 - Matches held in different cities
 - City-wise match distribution
 - Venue-wise match distribution
@@ -123,7 +127,9 @@ Explores the distribution of IPL matches across cities and stadiums.
 - Toss wins by team and city
 - Venue and winner comparison
 
-[📥 Download IPL Power BI Dashboard](./IPL_Dashboard.pbix)
+**Dashboard Screenshot:**
+
+![City and Venue Analysis](./Dashboard_Screenshots/venue_analysis.png)
 
 ## ⚙️ Data Cleaning and Transformation
 
@@ -134,7 +140,7 @@ Data preparation was performed using Power Query.
 - Cleaned text fields by removing extra spaces and unwanted characters.
 - Replaced missing values in numerical run columns with zero.
 - Prepared the Matches and Deliveries datasets for analysis.
-- Created a relationship between the two datasets using Match ID.
+- Created a relationship between the datasets using Match ID.
 
 ## 📐 Data Modelling and DAX
 
@@ -151,10 +157,8 @@ DAX measures were created to calculate important IPL statistics, including:
 
 ## 📈 Key Analysis Areas
 
-The project explores the following areas:
-
-1. **Player Analysis:** Batting runs, boundaries, strike rates, half-centuries, centuries and bowling performance.
-2. **Team Analysis:** Match wins, total runs, toss winners and match outcomes.
+1. **Player Analysis:** Runs, boundaries, strike rates, half-centuries, centuries, and bowling performance.
+2. **Team Analysis:** Match wins, total runs, toss winners, and match outcomes.
 3. **Toss Analysis:** Toss decisions and their relationship with match results.
 4. **Venue Analysis:** City-wise and stadium-wise match distribution.
 5. **Seasonal Analysis:** Changes in runs scored across IPL seasons.
@@ -169,37 +173,38 @@ The dashboards provide an interactive way to explore IPL data and understand:
 - Runs scored across different seasons.
 - Match distribution across cities and venues.
 
+## 📥 Download Power BI Dashboard
+
+[**Download IPL Dashboard.pbix**](./IPL%20Dashboard.pbix)
+
+Open the PBIX file using Microsoft Power BI Desktop.
+
 ## 📁 Repository Structure
 
 ```text
 IPL-Data-Analysis-PowerBI/
 │
-├── IPL_Dashboard.pbix
+├── README.md
+├── IPL Dashboard.pbix
 │
-├── Dataset/
-│   ├── matches.csv
-│   └── deliveries.csv
-│
-├── Dashboard_Screenshots/
-│   ├── overall_dashboard.webp
-│   ├── player_performance.webp
-│   ├── team_analysis.webp
-│   └── venue_analysis.webp
-│
-└── README.md
+└── Dashboard_Screenshots/
+    ├── overall_dashboard.png
+    ├── player_performance.png
+    ├── team_analysis.png
+    └── venue_analysis.png
 ```
 
 ## 🚀 How to Use This Project
 
 1. Clone or download this GitHub repository.
-2. Open `IPL_Dashboard.pbix` using Microsoft Power BI Desktop.
+2. Open `IPL Dashboard.pbix` using Microsoft Power BI Desktop.
 3. If required, update the dataset file paths in Power Query.
 4. Refresh the data.
-5. Explore the four dashboard pages and available filters.
+5. Explore all four dashboard pages and their available filters.
 
 ## 👩‍💻 Author
 
-**Data Analyst Portfolio Project**
+**Prachi Tarmale**
 
 GitHub: [PTarmale](https://github.com/PTarmale)
 
