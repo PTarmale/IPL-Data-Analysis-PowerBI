@@ -75,7 +75,7 @@ Provides a summary of IPL tournament statistics.
 - Total wickets by bowler
 - Economy rate by team
 
-[📥 Download IPL Power BI Dashboard](./IPL_Dashboard.pbix)
+Screenshot 2026-12-05 194531.png
 
 ### Page 2: Player Performance Analysis
 
