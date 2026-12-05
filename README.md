@@ -64,7 +64,11 @@ Provides an overall summary of IPL tournament statistics.
 
 **Analysis included:**
 
-- Total seasons, runs, matches, wickets, and teams
+- Total seasons
+- Total runs
+- Total matches
+- Total wickets
+- Total teams
 - Matches won by each team
 - Runs scored across seasons
 - Win percentage by toss decision
@@ -74,7 +78,7 @@ Provides an overall summary of IPL tournament statistics.
 
 **Dashboard Screenshot:**
 
-![IPL Overall Dashboard](./Dashboard_Screenshots/overall_dashboard.png)
+![IPL Overall Dashboard](./Dashboard_Screenshots/Screenshot%202026-12-05%20194531.png)
 
 ### 2. Player Performance Analysis
 
@@ -83,18 +87,20 @@ Focuses on individual batting and player statistics.
 **Analysis included:**
 
 - Player and team filters
-- Total runs, fours, and sixes
+- Total runs
+- Total fours (4s)
+- Total sixes (6s)
 - Average strike rate
 - Player-wise batting runs
 - Half-centuries (50s)
 - Centuries (100s)
 - Fours and sixes by batsman
-- Runs by team
-- Player batting statistics and run-outs
+- Total runs by team
+- Player-wise batting statistics and run-outs
 
 **Dashboard Screenshot:**
 
-![Player Performance Analysis](./Dashboard_Screenshots/player_performance.png)
+![Player Performance Analysis](./Dashboard_Screenshots/Screenshot%202026-12-05%20194604.png)
 
 ### 3. Team Performance Analysis
 
@@ -111,7 +117,7 @@ Compares team performance and toss-related statistics.
 
 **Dashboard Screenshot:**
 
-![Team Performance Analysis](./Dashboard_Screenshots/team_analysis.png)
+![Team Performance Analysis](./Dashboard_Screenshots/Screenshot%202026-12-05%20194701.png)
 
 ### 4. City & Venue Analysis
 
@@ -129,7 +135,7 @@ Explores the distribution of IPL matches across cities and stadiums.
 
 **Dashboard Screenshot:**
 
-![City and Venue Analysis](./Dashboard_Screenshots/venue_analysis.png)
+![City and Venue Analysis](./Dashboard_Screenshots/Screenshot%202026-12-05%20194720.png)
 
 ## ⚙️ Data Cleaning and Transformation
 
@@ -188,10 +194,11 @@ IPL-Data-Analysis-PowerBI/
 ├── IPL Dashboard.pbix
 │
 └── Dashboard_Screenshots/
-    ├── overall_dashboard.png
-    ├── player_performance.png
-    ├── team_analysis.png
-    └── venue_analysis.png
+    ├── README.md
+    ├── Screenshot 2026-12-05 194531.png
+    ├── Screenshot 2026-12-05 194604.png
+    ├── Screenshot 2026-12-05 194701.png
+    └── Screenshot 2026-12-05 194720.png
 ```
 
 ## 🚀 How to Use This Project
